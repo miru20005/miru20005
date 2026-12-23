@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mirudhula C 👋
 
-<!--
-**miru20005/miru20005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final-year CSBS student turning data into decisions.**
 
-Here are some ideas to get you started:
+Interested in Data Analytics, Web Development, and Java & Python programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+**Python · Java · SQL · HTML · CSS · JavaScript · Pandas · Matplotlib**
+
+## 🤝 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/mirudhula-c-59ab532a3) · [Instagram](https://www.instagram.com/dskyprincess_/)
+
+> Consistency, curiosity and a positive mindset turn small steps into big progress. ✨
